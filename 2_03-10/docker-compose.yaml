@@ -1,15 +1,12 @@
 services:
   frontend:
-    image: elalbany/frontend
-    ports:
-      - "5001:5001"
+    image: elalbany/frontend:latest
+
     environment:
       REACT_APP_BACKEND_URL: http://localhost:8000/
 
   backend:
-    image: elalbany/backend
-    ports:
-      - "8080:8080"
+    image: elalbany/backend:latest
     environment:
       REQUEST_ORIGIN: http://localhost:8000
       REDIS_HOST: redis
